@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To Do App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="main">
+            <h1>Welcome to my To Do App</h1>
+            <h2>Today's to-do list</h2>
+            <form class="inputs" id="form">
+                <label class="visually-hidden" for="input">New task</label>
+                <input id="input" type="text" placeholder="Enter a new task" autocomplete="off" required>
+                <button type="submit">Add to list</button>
+            </form>
+            <ul id="task-list" aria-label="todo list"></ul>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
